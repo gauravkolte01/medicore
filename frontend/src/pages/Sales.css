@@ -1,0 +1,527 @@
+.sale-modal {
+    max-width: 700px;
+}
+
+.sale-content {
+    padding: 1.5rem;
+}
+
+/* Customer Search Styles */
+.customer-search-section {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.customer-search-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.customer-search-input {
+    width: 100%;
+    padding: 0.75rem 2.5rem 0.75rem 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.customer-search-input:focus {
+    outline: none;
+    border-color: #00d9ff;
+    box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.1);
+}
+
+.customer-search-input::placeholder {
+    color: #a8b2d1;
+}
+
+.search-spinner {
+    position: absolute;
+    right: 12px;
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-top-color: #00d9ff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+.customer-selected-badge {
+    position: absolute;
+    right: 12px;
+    color: #00ff88;
+    font-size: 1.2rem;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.search-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #1a1a2e;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin-top: 4px;
+    max-height: 250px;
+    overflow-y: auto;
+    z-index: 100;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.search-result-item {
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.search-result-item:hover {
+    background: rgba(0, 217, 255, 0.1);
+}
+
+.search-result-item:last-of-type {
+    border-bottom: none;
+}
+
+.customer-name {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.customer-phone {
+    color: #a8b2d1;
+    font-size: 0.9rem;
+}
+
+.no-results {
+    padding: 1rem;
+    text-align: center;
+    color: #a8b2d1;
+}
+
+.create-new-option {
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    background: rgba(0, 255, 136, 0.1);
+    color: #00ff88;
+    font-weight: 600;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.2s ease;
+}
+
+.create-new-option:hover {
+    background: rgba(0, 255, 136, 0.2);
+}
+
+.btn-create-new {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: transparent;
+    border: 1px dashed rgba(0, 255, 136, 0.5);
+    color: #00ff88;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-create-new:hover {
+    background: rgba(0, 255, 136, 0.1);
+    border-style: solid;
+}
+
+/* New Customer Form */
+.new-customer-form {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+.new-customer-form .form-row {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.new-customer-form input,
+.new-customer-form select {
+    flex: 1;
+    padding: 0.65rem 0.75rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.new-customer-form input::placeholder {
+    color: #a8b2d1;
+}
+
+.new-customer-form input:focus,
+.new-customer-form select:focus {
+    outline: none;
+    border-color: #00d9ff;
+}
+
+.new-customer-form select {
+    min-width: 80px;
+    flex: 0.5;
+}
+
+.new-customer-form .form-actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+}
+
+.btn-cancel {
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 8px;
+    color: #a8b2d1;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s ease;
+}
+
+.btn-cancel:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.add-item-row {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.add-item-row select {
+    flex: 2;
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #ffffff;
+}
+
+.add-item-row input {
+    width: 80px;
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Medicine Search Styles */
+.medicine-search-wrapper {
+    position: relative;
+    flex: 2;
+}
+
+.medicine-search-input {
+    width: 100%;
+    padding: 0.75rem 2.5rem 0.75rem 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.medicine-search-input:focus {
+    outline: none;
+    border-color: #00d9ff;
+    box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.1);
+}
+
+.medicine-search-input::placeholder {
+    color: #a8b2d1;
+}
+
+.medicine-selected-badge {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #00ff88;
+    font-size: 1.2rem;
+}
+
+.medicine-dropdown {
+    max-height: 200px;
+}
+
+.medicine-name {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.medicine-info {
+    color: #a8b2d1;
+    font-size: 0.85rem;
+}
+
+.btn-add {
+    padding: 0.75rem 1.25rem;
+    background: linear-gradient(135deg, #00d9ff, #00ff88);
+    color: #0f0f1a;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cart {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+}
+
+.cart h3 {
+    color: #ffffff;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #a8b2d1;
+    padding: 2rem;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 0.75rem;
+    text-align: left;
+    color: #ffffff;
+}
+
+.cart-table th {
+    color: #a8b2d1;
+    font-size: 0.85rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-remove {
+    background: rgba(255, 71, 87, 0.2);
+    color: #ff4757;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: rgba(0, 217, 255, 0.1);
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.cart-total span:first-child {
+    color: #a8b2d1;
+    font-size: 1.1rem;
+}
+
+.total-amount {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #00ff88;
+}
+
+.btn-full {
+    width: 100%;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.btn-full:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Invoice Modal */
+.invoice-modal {
+    max-width: 600px;
+}
+
+.invoice-content {
+    padding: 2rem;
+}
+
+.invoice-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.invoice-header h1 {
+    font-size: 1.75rem;
+    background: linear-gradient(135deg, #00d9ff, #00ff88);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.25rem;
+}
+
+.invoice-header p {
+    color: #a8b2d1;
+}
+
+.invoice-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.invoice-info div {
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.invoice-info strong {
+    color: #a8b2d1;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+}
+
+.invoice-table th,
+.invoice-table td {
+    padding: 1rem;
+    text-align: left;
+    color: #ffffff;
+}
+
+.invoice-table th {
+    background: rgba(255, 255, 255, 0.05);
+    color: #a8b2d1;
+}
+
+.invoice-table td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.invoice-table tfoot td {
+    border-top: 2px solid rgba(255, 255, 255, 0.1);
+    font-size: 1.1rem;
+}
+
+@media print {
+
+    /* Hide everything except invoice */
+    body * {
+        visibility: hidden;
+    }
+
+    .modal-overlay,
+    .invoice-modal,
+    .invoice-modal * {
+        visibility: visible;
+    }
+
+    .modal-overlay {
+        position: absolute;
+        left: 0;
+        top: 0;
+        background: white !important;
+    }
+
+    .modal-close,
+    .invoice-modal .btn-primary {
+        display: none !important;
+    }
+
+    .invoice-modal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        max-width: 100%;
+        width: 100%;
+        background: white !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    .modal-header {
+        background: white !important;
+        border-bottom: 2px solid #333 !important;
+    }
+
+    .modal-header h2 {
+        color: #333 !important;
+    }
+
+    .invoice-content {
+        background: white !important;
+    }
+
+    .invoice-content *,
+    .invoice-header h1,
+    .invoice-header p,
+    .invoice-info *,
+    .invoice-table * {
+        color: #000 !important;
+        -webkit-text-fill-color: #000 !important;
+        background: transparent !important;
+    }
+
+    .invoice-header h1 {
+        background: none !important;
+        font-size: 1.5rem;
+    }
+
+    .invoice-table {
+        border: 1px solid #333;
+    }
+
+    .invoice-table th {
+        background: #f0f0f0 !important;
+        border-bottom: 2px solid #333 !important;
+    }
+
+    .invoice-table td {
+        border-bottom: 1px solid #ccc !important;
+    }
+
+    .invoice-table tfoot td {
+        border-top: 2px solid #333 !important;
+        font-weight: bold;
+    }
+}

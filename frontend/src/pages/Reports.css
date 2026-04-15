@@ -1,0 +1,105 @@
+.report-tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tab {
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #a8b2d1;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+}
+
+.tab:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.tab.active {
+    background: rgba(0, 217, 255, 0.15);
+    border-color: #00d9ff;
+    color: #00d9ff;
+}
+
+.date-filters {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.filter-group label {
+    color: #a8b2d1;
+}
+
+.filter-group input {
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+.report-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.report-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.summary-card {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    text-align: center;
+}
+
+.summary-card h3 {
+    color: #a8b2d1;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.summary-card .big-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.summary-card .revenue {
+    color: #00ff88;
+}
+
+.summary-card.warning {
+    border-color: rgba(255, 159, 67, 0.3);
+}
+
+.summary-card.warning .big-number {
+    color: #ff9f43;
+}
+
+.summary-card.danger {
+    border-color: rgba(255, 71, 87, 0.3);
+}
+
+.summary-card.danger .big-number {
+    color: #ff4757;
+}
